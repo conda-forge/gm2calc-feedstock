@@ -12,14 +12,14 @@ source:
   sha256: 24a4b0801adb20e253115d715e6f2edd33d44538700a533be606c456486ecabb
 
 build:
-  number: 1
+  number: 2
+  skip:
+    - win
 
 outputs:
   - package:
       name: gm2calc
     build:
-      skip:
-        - win
       script: build.sh
     requirements:
       build:
@@ -63,8 +63,6 @@ outputs:
     build:
       python:
         version_independent: true
-      skip:
-        - win
       script:
         - mkdir -p "${SP_DIR}"
         - cp "${RECIPE_DIR}/gm2calc.py" "${SP_DIR}/gm2calc.py"
