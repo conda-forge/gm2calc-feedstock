@@ -3,10 +3,6 @@ About gm2calc-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/gm2calc-feedstock/blob/main/LICENSE.txt)
 
-
-About gm2calc
--------------
-
 Home: https://gm2calc.hepforge.org/
 
 Package license: GPL-3.0-or-later
@@ -33,37 +29,6 @@ The `gm2calc-python` package differs from the upstream in its use of the
 ctypes interface instead of cppyy to allow for compatibility with environments
 the have ROOT installed, as ROOT's vendored cppyy disallows cppyy to be installed
 in the same environment.
-
-About gm2calc-suite
--------------------
-
-Home: https://gm2calc.hepforge.org
-
-Package license: GPL-3.0-or-later
-
-Summary: Calculates BSM contributions to the anomalous magnetic moment of the muon (g-2)
-
-Development: https://github.com/GM2Calc/GM2Calc
-
-Documentation: https://gm2calc.github.io
-
-GM2Calc calculates the new physics contributions to the anomalous magnetic
-moment of the muon a_mu = (g-2)/2 in the real MSSM and in the Two-Higgs
-Doublet Model (THDM) at the 1- and leading 2-loop level.  An estimate of
-the theory uncertainty associated with the calculation can also be
-provided.  GM2Calc can be run from the command line reading SLHA, GM2Calc-
-specific or THDM input, and provides C, C++, Mathematica and Python
-interfaces to its library.
-
-References:
-  * Eur.Phys.J. C76 (2016) no.2, 62 [arXiv:1510.08071]
-  * Eur.Phys.J. C82 (2022) no.3, 229 [arXiv:2110.13238]
-
-The `gm2calc-python` package differs from the upstream in its use of the
-ctypes interface instead of cppyy to allow for compatibility with environments
-the have ROOT installed, as ROOT's vendored cppyy disallows cppyy to be installed
-in the same environment.
-
 
 Current build status
 ====================
@@ -97,10 +62,10 @@ Current build status
                 </a>
               </td>
             </tr><tr>
-              <td>win_64</td>
+              <td>osx_arm64</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=28654&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/gm2calc-feedstock?branchName=main&jobName=win&configuration=win%20win_64_" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/gm2calc-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_" alt="variant">
                 </a>
               </td>
             </tr>
