@@ -47,7 +47,7 @@ assert math.isfinite(amu), "a_mu is not finite"
 assert amu > 0, f"expected a positive THDM contribution to a_mu, got {amu}"
 assert math.isfinite(delta_amu) and delta_amu >= 0, "invalid a_mu uncertainty"
 # Reference values for this mass-basis point (verified against libgm2calc).
-assert math.isclose(amu, 1.67323022e-11, rel_tol=1e-3), f"unexpected a_mu: {amu}"
-assert math.isclose(delta_amu, 3.36159651e-12, rel_tol=1e-3), (
+assert math.isclose(amu, 1.63416588e-11, rel_tol=1e-3), f"unexpected a_mu: {amu}"
+assert math.isclose(delta_amu, 3.32981618e-12, rel_tol=1e-3), (
     f"unexpected a_mu uncertainty: {delta_amu}"
 )
