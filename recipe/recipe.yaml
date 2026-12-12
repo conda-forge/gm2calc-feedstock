@@ -130,3 +130,4 @@ extra:
   feedstock-name: gm2calc
   recipe-maintainers:
     - matthewfeickert
+    - Expander
