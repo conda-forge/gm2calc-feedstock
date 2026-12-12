@@ -241,5 +241,6 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@Expander](https://github.com/Expander/)
 * [@matthewfeickert](https://github.com/matthewfeickert/)
 
