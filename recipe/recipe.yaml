@@ -33,8 +33,7 @@ outputs:
         # gm2calc v2.4.0+ sets CMake policy CMP0167 to NEW, so it requires the
         # BoostConfig.cmake that only libboost-devel provides.
         - libboost-devel
-        # gm2calc v2.3.1 is compatible with Eigen v3 but not v5
-        - eigen-abi-devel >=3.4.0,<5.0.0.0.0a0
+        - eigen-abi-devel
       ignore_run_exports:
         # Only the Boost headers are used, so don't depend on the Boost libraries
         from_package:
